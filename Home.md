@@ -11,6 +11,28 @@ Program ini kami buat untuk mempermudah pembelian dan pelayanan kepada konsumen,
 
 2. Lalu di Ramen Shibuya masih menggunakan sistem pemesanan yang bersifat konvensional hal ini menimbulkan lambatnya pengolahan data yang dihasilkan oleh Ramen Shibuya. Semua itu mengakibatkan terjadinya ketidak seimbangan kinerja dalam melakukan pengolahan data dimana semakin banyaknya konsumen dan pendapatan berarti semakin banyak pengolahan data yang harus dikerjakan.
 
+PENUTUP
+
+A. Kesimpulan
+Dari pembahasan diatas dapat disimpulkan bahwa :
+
+- prorgram operator ini bertujuan untuk memudahkan konsumen dalam memilih menu yang akan di beli beserta cara pembayarannya. Dan memudahkan pelayan dalam mengolah data konsumen.
+
+- proses pencatatan secara komputerisasi dapat membantu dalam mengolah data agar data-data dan laporan yang dihasilkan cepat,akurat,dan tepat, mengurangi risiko kesalahan data pesanan, serta mengurangi pekerjaan pelayan karena proses pencatatan pesanan sudah ditangani oleh komputer. Data-data pesanan yang terkumpul langsung diolah dalam bentuk laporan sehingga pelayan tidak perlu menghitung semua rangkap bukti pembayaran secara manual.
+
+- Waktu yang terpakai dalam proses pembayaran menjadi jauh lebih efisien mengurangi lambatnya pengolahan data yang dihasilkan dan semua itu mengakibatkan terjadinya ketidak seimbangan kinerja dalam melakukan pengolahan data serta mencegah terjadinya penumpukkan arsip yang tidak teratur dan lambatnya dalam melayani pelanggan untuk melakukan pembayaran.
+
+- Mengurangi pekerjaan pelayan karena proses pencatatan pesanan sudah ditangani oleh komputer data-data pesanan yang terkumpul langsung diolah dalam bentuk laporan sehingga pelayan tidak perlu menghitung semua rangkap bukti pembayaran secara manual.
+
+B. Saran 
+berdasarkan pembahasan dan kesimpulan yang diambil bahwa masih terdapat kekurangan pada program ini dan dapat dikembangkan menjadi lebih besar. Beberapa saran yang dapat disampaikan diantaranya :
+
+- Jenis menu yang dijual dapat ditambah menjadi lebih banyak dan lebih bervariasi.
+
+- Program dapat ditambahkan nama, alamat, dan nomor hp pelanggan.
+
+- Program ini dapat dikembangkan menjadi sebuah aplikasi dan diintegrasikkan dengan basis data yang kemudian bisa diterapkan di semua toko. 
+
 DAFTAR PUSTAKA
 
 - Nofriadi. (2015). Java Fundamental Dengan Netbeans 8.0.2. Yogyakarta: DeePublish.
