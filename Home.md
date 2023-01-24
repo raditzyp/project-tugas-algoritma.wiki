@@ -10,3 +10,13 @@ Program ini kami buat untuk mempermudah pembelian dan pelayanan kepada konsumen,
 1. sistem pemesanan pada Ramen Shibuya masih dilakukan secara manual belum menggunakan sistem komputerisasi dalam pengolahan sistem tersebut masih banyak yang mengandalkan pelayan untuk melayani pemesanan setiap pelanggan dengan mencatat pesanan menggunakan alat tulis dan kertas. Sistem pemesanan ini sering kali terdapat permasalahan yang ditimbulkan, hal ini menyebabkan permasalahan yaitu kekurangan dalam melakukan pengolahan data maupun dalam melakukan setiap transaksi yang mengakibatkan terjadinya penumpukan arsip yang tidak teratur dan lambatnya dalam melayani pelanggan untuk melakukan pembayaran karena proses transaksinya masih menggunakan tulisan tangan dan kertas, disamping itu dalam melakukan perhitungan masih menggunakan kalkulator.
 
 2. Lalu di Ramen Shibuya masih menggunakan sistem pemesanan yang bersifat konvensional hal ini menimbulkan lambatnya pengolahan data yang dihasilkan oleh Ramen Shibuya. Semua itu mengakibatkan terjadinya ketidak seimbangan kinerja dalam melakukan pengolahan data dimana semakin banyaknya konsumen dan pendapatan berarti semakin banyak pengolahan data yang harus dikerjakan.
+
+DAFTAR PUSTAKA
+
+- Nofriadi. (2015). Java Fundamental Dengan Netbeans 8.0.2. Yogyakarta: DeePublish.
+- Enterprise, J. (2015). Pengenalan Pemrograman Komputer. Jakarta: PT Elex Media Komputindo.
+- Hariyanto, B. (2014). Esensi-Esensi Bahasa Pemrograman Java: Disertai Lebih Dari 100 Contoh
+Program. Bandung: Informatika.
+- Sujarweni, V. W. (2015). Sistem Akuntansi. Yogyakarta: Pustaka Baru Press.
+- Sutabri, T. (2012). Analisis Sistem Informasi. In Analisa Sistem Informasi. Jakarta: Andi.
+- Rahman, F. (2015). Aplikasi pemesanan undangan online. Jurnal Sains Dan Informatika, 1(2), 78–87.
